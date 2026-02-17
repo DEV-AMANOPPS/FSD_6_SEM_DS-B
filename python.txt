@@ -1,0 +1,2 @@
+
+ This is appended data to file using fs module in node.js
